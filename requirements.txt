@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-fuzzy
+scipy
+networkx
+plotly
+requests
+jinja2
+packaging
