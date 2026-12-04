@@ -1,2 +1,170 @@
 # SC_MINI_Project_Football_Scout
 Intelligent Football Player Selection and Replacement Recommendation System Using Mamdani Fuzzy Logic | M.Tech Soft Computing Mini Project
+# ⚽ Football Scout AI
+
+## Intelligent Football Player Selection and Replacement Recommendation System Using Mamdani Fuzzy Logic
+
+**M.Tech Computer Engineering | Soft Computing Mini Project**
+
+**Developed by:** Swayam Deokar
+
+## Project Overview
+
+Football Scout AI is an intelligent football scouting and player replacement recommendation system developed using Mamdani Fuzzy Logic. The system evaluates football players based on their technical skills, physical abilities, overall ratings, defensive capabilities and individual skills.
+
+An interactive Streamlit dashboard enables users to analyze football clubs, identify weak players and recommend suitable replacements based on playing positions, fuzzy suitability scores and budget constraints.
+
+## Objectives
+
+- Apply Soft Computing techniques to football player evaluation.
+- Identify weak players within football clubs.
+- Recommend suitable replacement players.
+- Support budget-based player selection.
+- Provide interactive player comparison and visualization.
+- Demonstrate the practical application of Mamdani Fuzzy Inference.
+
+## Dataset
+
+| Parameter | Description |
+|---|---|
+| Dataset | FIFA 20 Player Dataset |
+| Total Players | 18,278 |
+| Original Attributes | 104 |
+| Selected Attributes | 15 |
+| Football Clubs | 698 |
+| Cleaned Dataset | players_clean.csv |
+
+## Methodology
+
+The system uses Mamdani Fuzzy Inference with five input variables:
+
+- Overall Rating
+- Technical Ability
+- Defending Ability
+- Physical Ability
+- Skill Ability
+
+Triangular membership functions classify input values into Low, Medium and High categories.
+
+The fuzzy inference system uses 12 fuzzy rules and centroid defuzzification to generate a suitability score between 0 and 100.
+
+The output categories are Poor, Average, Good and Excellent.
+
+## System Workflow
+
+1. Dataset collection and preprocessing
+2. Input variable preparation
+3. Fuzzy membership function generation
+4. Fuzzy rule evaluation
+5. Mamdani fuzzy inference
+6. Centroid defuzzification
+7. Position and budget filtering
+8. Player recommendation and visualization
+
+## Dashboard Features
+
+### Club Analysis
+
+- Football club selection
+- Squad analysis
+- Weak player identification
+- Budget-based replacement recommendations
+- Top five suitable replacement players
+
+### Player Analysis
+
+- Individual player selection
+- Player profile and attributes
+- Position-based replacement recommendations
+- Fuzzy suitability evaluation
+- Player comparison
+
+### Interactive Visualizations
+
+- Radar charts
+- Attribute comparison charts
+- Fuzzy suitability gauges
+- Membership function visualization
+- Player photographs, where available
+- Downloadable scouting reports
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-Fuzzy
+- Plotly
+- SciPy
+- Google Colab
+- Wikipedia API
+- GitHub
+
+## Installation and Execution
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/Swayam-1818/SC_MINI_Project_Football_Scout.git
+```
+
+### Step 2: Open the project directory
+
+```bash
+cd SC_MINI_Project_Football_Scout
+```
+
+### Step 3: Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the application
+
+```bash
+streamlit run app.py
+```
+
+The application can be accessed through the local URL displayed in the terminal.
+
+## Repository Structure
+
+```text
+SC_MINI_Project_Football_Scout/
+├── app.py
+├── players_clean.csv
+├── requirements.txt
+└── README.md
+```
+
+## Applications
+
+- Football player scouting
+- Squad improvement
+- Player replacement analysis
+- Budget-based transfer planning
+- Sports performance analytics
+- Fuzzy logic decision-support systems
+
+## Limitations
+
+- Recommendations are based on historical FIFA 20 player attributes.
+- Player ratings do not represent current real-world performance.
+- Player photographs depend on external API availability.
+- Recommendations provide decision support rather than guaranteed real-world outcomes.
+
+## Conclusion
+
+Football Scout AI demonstrates the practical implementation of Mamdani Fuzzy Logic in sports analytics. The system combines fuzzy reasoning, player attributes, position requirements and budget constraints to provide interpretable football player replacement recommendations through an interactive dashboard.
+
+## Acknowledgements
+
+- FIFA 20 Player Dataset
+- Scikit-Fuzzy
+- Streamlit
+- Plotly
+- Wikipedia API
+
+Developed for academic and educational purposes as part of the M.Tech Soft Computing curriculum.
