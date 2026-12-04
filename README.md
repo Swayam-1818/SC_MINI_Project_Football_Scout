@@ -154,6 +154,12 @@ SC_MINI_Project_Football_Scout/
 - Player photographs depend on external API availability.
 - Recommendations provide decision support rather than guaranteed real-world outcomes.
 
+## Project Demo Video
+
+Watch the complete working demonstration of Football Scout AI, including Club Analysis, Player Analysis, Mamdani Fuzzy Logic-based player recommendations and interactive dashboard features.
+
+[▶ Watch Project Demo Video](https://drive.google.com/file/d/1Ju8hwSwU8KEz3OqT4HW8KVYETvGsqQJS/view?usp=drive_link)
+
 ## Conclusion
 
 Football Scout AI demonstrates the practical implementation of Mamdani Fuzzy Logic in sports analytics. The system combines fuzzy reasoning, player attributes, position requirements and budget constraints to provide interpretable football player replacement recommendations through an interactive dashboard.
