@@ -153,7 +153,32 @@ SC_MINI_Project_Football_Scout/
 - Player ratings do not represent current real-world performance.
 - Player photographs depend on external API availability.
 - Recommendations provide decision support rather than guaranteed real-world outcomes.
+## 🚀 Run Dashboard in Google Colab
 
+The project provides a simplified Google Colab notebook containing only three code cells to launch the interactive Football Scout AI dashboard without executing the complete implementation notebook.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1lZM01P9Ikd46Cr9JJJUtNTsQiqCddJiC)
+
+### Execution Instructions
+
+1. Click the **Open in Colab** button above.
+2. Connect to the Google Colab runtime.
+3. Execute the three cells sequentially:
+   - **Cell 1:** Download the GitHub repository and install required dependencies.
+   - **Cell 2:** Start the Streamlit dashboard server.
+   - **Cell 3:** Generate the dashboard access link.
+4. Click the generated link to open Football Scout AI.
+5. Keep the Google Colab runtime connected while using the dashboard.
+
+### Requirements
+
+- Google account
+- Active internet connection
+- Google Colab runtime
+
+No manual dataset uploading, Google Drive mounting or local software installation is required.
+
+**Note:** The generated dashboard URL is temporary and remains accessible while the Colab runtime and Streamlit server are active.
 ## Project Demo Video
 
 Watch the complete working demonstration of Football Scout AI, including Club Analysis, Player Analysis, Mamdani Fuzzy Logic-based player recommendations and interactive dashboard features.
