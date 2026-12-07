@@ -157,8 +157,7 @@ SC_MINI_Project_Football_Scout/
 
 The project provides a simplified Google Colab notebook containing only three code cells to launch the interactive Football Scout AI dashboard without executing the complete implementation notebook.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1lZM01P9Ikd46Cr9JJJUtNTsQiqCddJiC)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Swayam-1818/SC_MINI_Project_Football_Scout/blob/main/SC_Mini_project_Demo.ipynb)
 ### Execution Instructions
 
 1. Click the **Open in Colab** button above.
